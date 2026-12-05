@@ -32,12 +32,40 @@ For our inferential analysis, we will conduct a hypothesis test for two proporti
 # Results
 
 <!--Divide this section into two sub-sections:  One for your descriptive  results and one for your inferential results.!-->
-
+ 
 ## Descriptive Results
+Before we begin analyzing our data, we will use the filter command to create a subset of the original dataset that only includes female participants.
+
+```{r}
+females <- filter(triUmp, gender == "F")
+```
+
+This allows us to focus only on the population we are interested in for this study.
 
 ### Graphical Descriptive Results
 
 <!--Graphical results here.  Make sure to show your code.  Provide appropriate labels for axes, giving units if possible, and provide a good title for the graph, too.  Use the graphical results to describe the patterns if any that exist in the data as focused toward the research question. Bottom line is to explain the features of the graph that are relevant to conforming or departing to what is expected by your null hypothesis !-->
+
+We will first use a bar chart to compare the number of females who became infected and those who did not become infected in each treatment group.
+
+```{r}
+barchartGC(~infected + treatment,data=females,
+           main="Infection Status Among Females by Treatment",
+           xlab="Infection Status",
+           ylab="Frequency")
+```
+
+Looking at the bar chart, we can see that the majority of females in both treatment groups did not become infected. However, there appears to be a higher number of females who became infected in the drug group compared to the placebo group. Since the two groups have different numbers of participants, we will also look at a percentage bar chart to get a better comparison of the infection rates.
+
+
+```{r}
+barchartGC(~treatment + infected,data=females, type="percent",
+           main="Infection Rates by Treatment",
+           xlab="Treatment",
+           ylab="Percentage")
+```
+
+Looking at the percentage bar chart, we can see that the majority of females in both treatment groups did not become infected. However, the percentage of females who became infected was slightly higher in the drug group than in the placebo group. Under our null hypothesis ($H_0$), we would expect the infection rates to be similar between the two groups. The pattern we see in the graph goes against what we would expect if the drug was effective. However, we will need to conduct further statistical analysis to determine whether the difference is statistically significant.
 
 ### Numerical Descriptive Results
 
