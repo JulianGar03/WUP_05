@@ -15,7 +15,11 @@ triUmp <-read.csv(file="triUmpsal.csv",header=TRUE)
 
 <!--In this section you explain what you are trying to show.  Where did the data come from?  What is the research or other question you are trying to answer?.  If you skimp in this section expect to be marked down in your grade. Paint a picture of the project a couple of paragraphs is expected!-->
 
-A new  preventative aides drug (triUmpsal) is under test in clinical trials. Consider only the females, does this drug seem effective?  Hint - use dplyr to obtain that subpopulation with the filter command.
+A new preventative AIDS drug called triUmpsal is currently being tested to determine how effective it is in preventing infection. The data used in this report comes from a clinical trial where participants were given either the drug or a placebo. By comparing the infection rates between the two groups, we can get a better understanding of whether the drug is effective or not.
+
+For this study, we will only be focusing on the female participants within the dataset. We will use graphical, numerical, and inferential methods to compare the proportion of females who became infected in each group. The question we are trying to answer is whether there is enough statistical evidence to suggest that triUmpsal reduces the likelihood of infection among females.
+
+Our null hypothesis ($H_0$) is that the proportion of females who become infected is the same for both the drug and placebo groups. Our alternative hypothesis ($H_A$) is that the proportion of females who become infected in the drug group is lower than that of the placebo group.
 
 # Methods
 
