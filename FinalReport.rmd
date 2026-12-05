@@ -96,7 +96,6 @@ $H_0: p_{drug} = p_{placebo}$
 $H_A: p_{drug} < p_{placebo}$
 
 Where $p_{drug}$ represents the population proportion of females who become infected when receiving the drug and $p_{placebo}$ represents the population proportion of females who become infected when receiving the placebo.
-     
 We will be using a significance level of $\alpha = 0.05$.
 
 A hypothesis test for two proportions is appropriate for this study because we are comparing the proportion of females who became infected between two separate treatment groups. Both groups have more than 10 infected and 10 non-infected participants, so the large sample condition is satisfied. We will also assume that the observations are independent of one another.
