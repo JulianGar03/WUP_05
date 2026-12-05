@@ -71,6 +71,21 @@ Looking at the percentage bar chart, we can see that the majority of females in 
 
 <!--Numerical results go here. Use the numerical results to describe the patterns if any that exist in the data as focused toward the research question!-->
 
+To get a better understanding of the results from our graphs, we will create a two-way table to compare the number of females who became infected and those who did not become infected in each treatment group.
+
+```{r}
+table1 <- xtabs(~treatment + infected, data=females)
+table1
+```
+Looking at the two-way table, we can see that out of the 5,694 females who received the drug, 210 became infected and 5,484 did not. Out of the 6,074 females who received the placebo, 147 became infected and 5,927 did not. Although there were fewer females in the drug group, there was still a higher number of infections compared to the placebo group.
+
+Since the two treatment groups have different sample sizes, we will calculate the row percentages to get a better comparison of the infection rates.
+
+```{r}
+rowPerc(table1)
+```
+Looking at the row percentages, we can see that 3.69% of females who received the drug became infected, compared to 2.42% of females who received the placebo. This gives us a difference of 1.27 percentage points between the two groups. Under our null hypothesis ($H_0$), we would expect the infection rates to be similar. However, our results show that the drug group had a higher infection rate, which is the opposite of what we expected under our alternative hypothesis ($H_A$). We will now conduct an inferential test to determine whether there is enough statistical evidence to support our alternative hypothesis.
+
 ## Inferential Results
 
 <!--State hypothesis clearly.  Make sure your discussion of the inferential test covers all the aspects that the test output produces, such as test statistic, p-value etc.  Make a decision about the null hypothesis, explain the assumptions on which the selected test/procedure was based, and why the chosen procedure satisfys the assumptions and is appropriate to answer the research question!-->
