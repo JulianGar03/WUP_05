@@ -87,9 +87,29 @@ rowPerc(table1)
 Looking at the row percentages, we can see that 3.69% of females who received the drug became infected, compared to 2.42% of females who received the placebo. This gives us a difference of 1.27 percentage points between the two groups. Under our null hypothesis ($H_0$), we would expect the infection rates to be similar. However, our results show that the drug group had a higher infection rate, which is the opposite of what we expected under our alternative hypothesis ($H_A$). We will now conduct an inferential test to determine whether there is enough statistical evidence to support our alternative hypothesis.
 
 ## Inferential Results
-
 <!--State hypothesis clearly.  Make sure your discussion of the inferential test covers all the aspects that the test output produces, such as test statistic, p-value etc.  Make a decision about the null hypothesis, explain the assumptions on which the selected test/procedure was based, and why the chosen procedure satisfys the assumptions and is appropriate to answer the research question!-->
 
+For our inferential analysis, we will conduct a hypothesis test for two proportions to determine whether triUmpsal is effective in reducing the likelihood of infection among females.
+
+$H_0: p_{drug} = p_{placebo}$
+
+$H_A: p_{drug} < p_{placebo}$
+
+Where $p_{drug}$ represents the population proportion of females who become infected when receiving the drug and $p_{placebo}$ represents the population proportion of females who become infected when receiving the placebo.
+
+We will be using a significance level of $\alpha = 0.05$.
+
+A hypothesis test for two proportions is appropriate for this study because we are comparing the proportion of females who became infected between two separate treatment groups. Both groups have more than 10 infected and 10 non-infected participants, so the large sample condition is satisfied. We will also assume that the observations are independent of one another.
+Now that we have stated our hypotheses and discussed the assumptions, we will conduct a one-sided hypothesis test for two proportions.
+
+```{r}
+proptestGC(x=c(210,147), n=c(5694,6074),
+           p=0, alternative="less")
+```
+
+From our hypothesis test, we obtained a difference in proportions of 0.01268 and a standard error of 0.003182. Our 95% one-sided confidence interval ranges from -1 to 0.017914, which includes zero. We also obtained a test statistic of 3.985 and a p-value that rounded to 1. Since our p-value is greater than our significance level of 0.05, we fail to reject our null hypothesis ($H_0$).
+
+Based on these results, there is not enough statistical evidence to support our alternative hypothesis ($H_A$) that triUmpsal reduces the infection rate among females. In fact, the females who received the drug had a higher observed infection rate than those who received the placebo.
 
 # Discussion and Conclusion
 
