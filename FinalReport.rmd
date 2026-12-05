@@ -13,8 +13,6 @@ triUmp <-read.csv(file="triUmpsal.csv",header=TRUE)
 
 # Introduction
 
-<!--In this section you explain what you are trying to show.  Where did the data come from?  What is the research or other question you are trying to answer?.  If you skimp in this section expect to be marked down in your grade. Paint a picture of the project a couple of paragraphs is expected!-->
-
 A new preventative AIDS drug called triUmpsal is currently being tested to determine how effective it is in preventing infection. The data used in this report comes from a clinical trial where participants were given either the drug or a placebo. By comparing the infection rates between the two groups, we can get a better understanding of whether the drug is effective or not.
 
 For this study, we will only be focusing on the female participants within the dataset. We will use graphical, numerical, and inferential methods to compare the proportion of females who became infected in each group. The question we are trying to answer is whether there is enough statistical evidence to suggest that triUmpsal reduces the likelihood of infection among females.
@@ -23,7 +21,13 @@ Our null hypothesis ($H_0$) is that the proportion of females who become infecte
 
 # Methods
 
-<!--Decide on your methods:  use "variable analysis" or other appropriate descriptors.  Make sure to choose at least one graphical method and at least one numerical method. Discuss what data manipulations may be needed for example subsetting or other binning procedures and what sort of graphical displays and inferential tools will be used!-->
+For this study, we will be comparing two categorical variables. Our explanatory variable is treatment because we are looking at whether the participants received the drug or a placebo. Our response variable is infection status because we are looking at whether or not the participants became infected.
+
+Since we are only focusing on females, we will use the filter command to create a subset of the original dataset that only includes female participants.
+
+For our graphical analysis, we will use a bar chart to visually compare the infection rates between the two treatment groups. For our numerical analysis, we will use a two-way table and percentages to better understand the differences between the two groups.
+
+For our inferential analysis, we will conduct a hypothesis test for two proportions to determine whether there is enough statistical evidence to reject our null hypothesis ($H_0$). We will use a significance level of $\alpha = 0.05$. 
 
 # Results
 
